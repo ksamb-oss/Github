@@ -1,0 +1,27 @@
+html, body{padding: 0; margin: 0; background-color: black;
+
+}
+
+h4{
+    padding:0;
+    margin:0;
+}
+
+.login_wrap{ height: 100vh; display: flex;align-items: center; justify-content: center;}
+.login_wrap .login_form_wrap{background: darkgray; padding: 45px; width: 300px;}
+.login_wrap .login_form_wrap label{display: block; font-size: 14px; padding-bottom: 5px;}
+
+
+.login_wrap .login_form_wrap .form-group{
+    padding-top: 15px;
+}
+
+.login_wrap .login_form_wrap .form-group .form-group input{
+    box-sizing: border-box;
+    height: 35px;
+    padding : 0px 10px;
+    width: 100px;
+}
+button.btn-primary{width: 100%; margin-top: 15px ;height: 35px; background-color: #333; color:#fff}
+
+button.btn-primary:hover{background: #000;transition: 2s;}

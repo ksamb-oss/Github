@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KB Music</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .song {
+            margin: 15px 0;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🎵 KB Music Search</h1>
+
+<!-- SEARCH BAR -->
+<input 
+    type="text" 
+    id="searchInput" 
+    placeholder="Search for a song..."
+>
+
+<!-- SONG LIST -->
+<div id="songList">
+
+    <div class="song" data-title="use your heart swv">
+        <p>Use Your Heart — SWV</p>
+        <audio controls src="Use Your Heart (Interlude).mp3"></audio>
+    </div>
+
+    <div class="song" data-title="green eyes erykah badu">
+        <p>Green Eyes — Erykah Badu</p>
+        <audio controls src="Green Eyes.mp3"></audio>
+    </div>
+
+    <div class="song" data-title="adrenaline ateez">
+        <p>Adrenaline — ATEEZ</p>
+        <audio controls src="ATEEZ(에이티즈) - 'Adrenaline' Official MV.mp3"></audio>
+    </div>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+    const searchInput = document.getElementById("searchInput");
+    const songs = document.querySelectorAll(".song");
+
+    searchInput.addEventListener("keyup", function () {
+        const searchText = searchInput.value.toLowerCase();
+
+        songs.forEach(function (song) {
+            const title = song.dataset.title;
+
+            if (title.includes(searchText)) {
+                song.classList.remove("hidden");
+            } else {
+                song.classList.add("hidden");
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
